@@ -72,6 +72,7 @@ As you can see in my profile I have a few Open Source projects and offer [Paid S
 
 ## [WikiZEIT](https://wikizeit.edu.pl/) Posts in Polish (🇵🇱)
 <!--START_SECTION:wikizeit-->
+* [Czy można używać AI w Polskiej Wikipedii?](https://wikizeit.edu.pl/blog/sztuczna-inteligencja-polska-wikipedia/?utm_source=rss&utm_medium=feed)
 * [Gdzie czytać o Wikipedii? Przegląd blogów i serwisów.](https://wikizeit.edu.pl/blog/blogi-o-wikipedii/?utm_source=rss&utm_medium=feed)
 * [Piotr Konieczny z Niebezpiecznika miał zostać skasowany](https://wikizeit.edu.pl/blog/piotr-konieczny-skasowany/?utm_source=rss&utm_medium=feed)
 * [Biblioteka Wikipedii, skąd brać źródła?](https://wikizeit.edu.pl/blog/biblioteka-wikipedii/?utm_source=rss&utm_medium=feed)
@@ -81,7 +82,6 @@ As you can see in my profile I have a few Open Source projects and offer [Paid S
 * [Jak napisać bota do Wikipedii](https://wikizeit.edu.pl/blog/bot-w-wikipdii/?utm_source=rss&utm_medium=feed)
 * [Konkursy Fotograficzne Wikimedia Commons](https://wikizeit.edu.pl/blog/konkursy-fotograficzne/?utm_source=rss&utm_medium=feed)
 * [Płatna Edycja Wikipedii w Polsce](https://wikizeit.edu.pl/blog/platne-edycje-wikipedii/?utm_source=rss&utm_medium=feed)
-* [Czy Wikipedia jest płatna? Wikimedia Enterprise i SEO](https://wikizeit.edu.pl/blog/wikipedia-enterprise/?utm_source=rss&utm_medium=feed)
 <!--END_SECTION:wikizeit-->
 
 ## My Other Article
